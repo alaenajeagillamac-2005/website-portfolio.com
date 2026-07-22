@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio Website</title>
+  <link rel="stylesheet" href="portfolio style.css">
+  <script src="https://kit.fontawesome.com/d2032e5612.js" crossorigin="anonymous"></script>
+</head>
+<body>
+ <div id="header">
+   <div class="container">
+     <nav>
+       <div id="logo" class="logo">AJ</div>
+       <ul>
+         <li><a href="#header">Home</a></li>
+         <li><a href="#about">About</a></li>
+         <li><a href="#services">Services</a></li>
+         <li><a href="#portfolio">Portfolio</a></li>
+         <li><a href="#contact">Contact</a></li>
+       </ul>
+     </nav>
+     <div class="header-text">
+       <p>Web Developer/Writer/Digital Artist</p>
+       <h1>Hi, I'm <span>Alaena Jea Gillamac</span><br>from the Philippines</h1>
+     </div>
+   </div>
+ </div>
+ <!---------about---------->
+ <div id="about">
+   <div class="container">
+     <div class="row">
+       <div class="about-col-1">
+         <img src="Profile Picture.jpg">
+       </div>
+       <div class="about-col-2">
+         <h1 class="sub-title">About Me</h1>
+         <p>I am a reliable, self-motivated remote student freelancer dedicated to delivering high-quality results on time. I prioritize proactive communication and seamless organization to take tasks off your plate and build lasting trust. Highly adaptable and independent, I manage projects efficiently and solve problems quickly so you can focus entirely on the big picture.</p>
+         
+         <div class="tab-titles">
+           <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+           <p class="tab-links" onclick="opentab('experience')">Experience</p>
+           <p class="tab-links" onclick="opentab('education')">Education</p>
+         </div>
+         <div class="tab-contents active-tab" id="skills">
+           <ul>
+             <li><span>Website Making</span><br>Creating designs from scratch</li>
+             <li><span>Writing</span><br>In Formal & Informal Settings</li>
+             <li><span>Digital Arts</span><br>Creating logos, illustrations, & backdrops according to the themes</li>
+           </ul>
+         </div>
+         <div class="tab-contents" id="experience">
+          <ul>
+             <li><span>Education Based: Grade 5 & 6</span><br>HTML only - For Beginners</li>
+             <li><span>Education Based: Grade 7 & 8 </span><br>Wix & Webflow - With Design Templates</li>
+             <li><span>Education Based: Grade 9 & 10</span><br>HTML, CSS, Javascript & Python - From Scratch </li>
+           </ul>
+         </div>
+         <div class="tab-contents" id="education">
+           <ul>
+             <li><span>Sage Prep Schoolhouse</span><br>Grades 1 to 10: 2013 - 2023</li>
+             <li><span>St. Theresa's College of Cebu</span><br>Senior High School: 2023 - 2025</li>
+             <li><span>National University</span><br>College: 2025 - present</li>
+           </ul>
+         </div>
+       </div>
+     </div>
+   </div>
+ </div>
+ <!----------services---------->
+ <div id="services">
+   <div class="container">
+     <h1 class="sub-title">My Services</h1>
+     <div class="services-list">
+       <div>
+         <i class="fa-solid fa-code fa-5x"></i>
+         <h2>Web Design</h2>
+         <p>Encode designs and layers from scratch or using sample templates.</p>
+         <a href="https://xtratheme.com/landing/">Learn More</a>
+       </div>
+       <div>
+         <i class="fa-solid fa-pen-clip fa-5x"></i>
+         <h2>Writing</h2>
+         <p>Thoughts and ideas are expressed in any written context.</p>
+         <a href="https://www.aliventures.com/best-free-writing-tools/">Learn More</a>
+       </div>
+       <div>
+         <i class="fa-solid fa-eye-dropper fa-5x"></i>
+         <h2>Digital Arts</h2>
+         <p>Illustrations and backdrops are made with online art tools.</p>
+         <a href="https://www.painterartist.com/en/tips/digital-drawing/tools/">Learn More</a>
+       </div>
+     </div>
+   </div>
+ </div>
+ <!----------portfolio--------->
+ <div id="portfolio">
+  <div class="container">
+    <h1 class="sub-title">My Work</h1>
+    <div class="work-list">
+      <div class="work">
+        <img src="work 1.jpg">
+        <div class="layer">
+          <h3>Website Making</h3>
+          <p>This line of work is the strategic display of live, functional web projects that demonstrates your end-to-end coding, design, and problem-solving capabilities to prospective clients or employers.</p>
+          <a href="https://youtu.be/L9h0pLCtYDo?si=bdbC7dt6pPKcvZqH"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="work 2.jpg">
+        <div class="layer">
+          <h3>Digital Writing</h3>
+          <p>This line of work is a curated collection of online articles, copywriting, and digital content that demonstrates your ability to adapt your voice, optimize for search engines, and drive audience engagement across different online platforms.</p>
+          <a href="https://youtu.be/ydyfLWUPxz8?si=B61oyKrHFLrZZw6w"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="work 3.jpeg">
+        <div class="layer">
+          <h3>Online Artworking</h3>
+          <p>This line of work is a curated showcase of before-and-after projects that demonstrates your technical precision, mastery of layout guidelines, and ability to prep complex creative designs flawlessly for print or digital production.</p>
+          <a href="https://youtu.be/bsmgbh58nNw?si=31iQNLthsBJkQ4dz"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </div>
+    <a href="https://docs.google.com/document/d/1QXw155uQawkXOi2QDUevsje9wKQMHH9_1L56uPWIWj4/edit?usp=drivesdk" class="btn">See More</a>
+  </div>
+ </div>
+ <!----------contact--------->
+ <div id="contact">
+   <div class="container">
+     <div class="row">
+       <div class="contact-left">
+         <h1 class="sub-title">Contact Me</h1>
+         <p><i class="fa-solid fa-envelope fa-2xl" style="color: #5c5c99;"></i> alaenajeagillamac@gmail.com</p>
+         <p><i class="fa-solid fa-phone fa-2xl" style="color: #5c5c99;"></i> (+63)906 534 5053</p>
+         <div class="social-icons">
+           <a href="https://www.facebook.com/alaena.jea"><i class="fa-brands fa-square-facebook"></i></a>
+           <a href="https://www.instagram.com/jeaalaena?igsh=NXYycXV1NnFwaDd2"><i class="fa-brands fa-square-instagram"></i></a>
+           <a href="https://x.com/jea_alaena?s=11&t=4seOiHSg8tOPpHHi5snnxA"><i class="fa-brands fa-square-x-twitter"></i></a>
+           <a href="https://www.linkedin.com/in/alaena-jea-gillamac-83315a41a?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fa-brands fa-linkedin"></i></a>
+         </div>
+         <a href="https://canva.link/rc86naf27hd3t1t" download class="btn btn2">Download CV</a>
+       </div>
+       <div class="contact-right">
+         <form>
+           <input type="text" name="name" placeholder="Your Name" required>
+           <input type="email" name="email" placeholder="Your Email" required>
+           <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+           <button type="submit" class="btn btn2">Submit</button>
+         </form>
+       </div>
+     </div>
+   </div>
+   <div class="copyright">
+     <p>© 2026 by Alaena Jea Gillamac | All Rights Reserved <i class="fa-solid fa-heart" style="color: rgb(127, 0, 255);"></i></p>
+   </div>
+ </div>
+ 
+ 
+ 
+ <script>
+   
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+    
+    function opentab(tabname){
+      for(tablink of tablinks){
+        tablink.classList.remove("active-link");
+      }
+      for(tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab");
+      }
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+    
+ </script>
+ 
+</body>
+</html>
